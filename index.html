@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Built for Tom Gratwicke | Bradley Copy Ltd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            margin: 0 !important;
+            padding: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html {
+            scroll-behavior: smooth !important;
+        }
+
+        body {
+            font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif !important;
+            background-color: #1B1B1B !important;
+            color: #CCCCCC !important;
+            line-height: 1.6 !important;
+            overflow-x: hidden !important;
+            -webkit-font-smoothing: antialiased !important;
+        }
+
+        h1, h2, h3, h4, h5, h6, p, span, div, a, li, strong, em {
+            color: inherit !important;
+        }
+
+        /* ===== UTILITY ===== */
+        .container {
+            max-width: 1100px !important;
+            margin: 0 auto !important;
+            padding: 0 24px !important;
+        }
+
+        .reveal {
+            opacity: 0 !important;
+            transform: translateY(40px) !important;
+            transition: opacity 0.7s ease, transform 0.7s ease !important;
+        }
+
+        .reveal.visible {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+
+        /* ===== TOP BAR ===== */
+        .top-bar {
+            padding: 24px 0 !important;
+            text-align: center !important;
+            border-bottom: 1px solid #2a2a2a !important;
+        }
+
+        .top-bar span {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            letter-spacing: 3px !important;
+            text-transform: uppercase !important;
+            color: #888888 !important;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 100px 0 70px !important;
+            text-align: center !important;
+            background-color: #1B1B1B !important;
+        }
+
+        .hero-eyebrow {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 700 !important;
+            letter-spacing: 5px !important;
+            text-transform: uppercase !important;
+            color: #37CA37 !important;
+            margin-bottom: 20px !important;
+            display: block !important;
+        }
+
+        .hero-name {
+            font-family: 'Montserrat', sans-serif !important;
+            font-style: italic !important;
+            font-weight: 900 !important;
+            font-size: 88px !important;
+            line-height: 1.05 !important;
+            color: #12E377 !important;
+            margin-bottom: 28px !important;
+            text-shadow: 0 0 40px rgba(18, 227, 119, 0.35), 0 0 80px rgba(18, 227, 119, 0.15) !important;
+        }
+
+        .hero-subtitle {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 22px !important;
+            font-weight: 600 !important;
+            color: #FFFFFF !important;
+            margin-bottom: 20px !important;
+        }
+
+        .hero-desc {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 16px !important;
+            color: #888888 !important;
+            max-width: 620px !important;
+            margin: 0 auto !important;
+            line-height: 1.75 !important;
+        }
+
+        /* ===== STATS BAR ===== */
+        .stats-bar {
+            padding: 48px 0 !important;
+            background-color: #111111 !important;
+            border-top: 1px solid #2a2a2a !important;
+            border-bottom: 1px solid #2a2a2a !important;
+        }
+
+        .stats-grid {
+            display: flex !important;
+            justify-content: center !important;
+            gap: 60px !important;
+            flex-wrap: wrap !important;
+        }
+
+        .stat-item {
+            text-align: center !important;
+        }
+
+        .stat-number {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 48px !important;
+            font-weight: 800 !important;
+            color: #37CA37 !important;
+            line-height: 1.1 !important;
+            display: block !important;
+        }
+
+        .stat-label {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            letter-spacing: 1.5px !important;
+            text-transform: uppercase !important;
+            color: #CCCCCC !important;
+            margin-top: 8px !important;
+            display: block !important;
+        }
+
+        /* ===== SECTION HEADINGS ===== */
+        .section-heading {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 32px !important;
+            font-weight: 700 !important;
+            color: #FFFFFF !important;
+            text-align: center !important;
+            margin-bottom: 16px !important;
+        }
+
+        .section-subheading {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 16px !important;
+            color: #888888 !important;
+            text-align: center !important;
+            max-width: 600px !important;
+            margin: 0 auto 48px auto !important;
+            line-height: 1.7 !important;
+        }
+
+        /* ===== DELIVERABLES SECTION ===== */
+        .deliverables-section {
+            padding: 80px 0 !important;
+            background-color: #1B1B1B !important;
+        }
+
+        .phase-label {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 11px !important;
+            font-weight: 700 !important;
+            letter-spacing: 4px !important;
+            text-transform: uppercase !important;
+            color: #37CA37 !important;
+            margin-bottom: 24px !important;
+            display: block !important;
+        }
+
+        .deliverable-card {
+            background: #111111 !important;
+            border: 1px solid #2a2a2a !important;
+            border-radius: 16px !important;
+            margin-bottom: 20px !important;
+            overflow: hidden !important;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease !important;
+            box-shadow: 0 2px 16px rgba(0, 0, 0, 0.3) !important;
+        }
+
+        .deliverable-card:hover {
+            border-color: #37CA37 !important;
+            box-shadow: 0 4px 24px rgba(55, 202, 55, 0.1) !important;
+        }
+
+        .deliverable-header {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            padding: 24px 28px !important;
+            cursor: pointer !important;
+            user-select: none !important;
+        }
+
+        .deliverable-header-left {
+            flex: 1 !important;
+        }
+
+        .deliverable-title {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 18px !important;
+            font-weight: 700 !important;
+            color: #FFFFFF !important;
+            margin-bottom: 4px !important;
+        }
+
+        .deliverable-desc {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 14px !important;
+            color: #888888 !important;
+            line-height: 1.6 !important;
+        }
+
+        .toggle-icon {
+            width: 36px !important;
+            height: 36px !important;
+            min-width: 36px !important;
+            border-radius: 50% !important;
+            background: rgba(55, 202, 55, 0.1) !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            margin-left: 20px !important;
+            transition: transform 0.3s ease, background 0.3s ease !important;
+        }
+
+        .toggle-icon.open {
+            transform: rotate(45deg) !important;
+            background: rgba(55, 202, 55, 0.2) !important;
+        }
+
+        .toggle-icon svg {
+            width: 16px !important;
+            height: 16px !important;
+            stroke: #37CA37 !important;
+            stroke-width: 2.5 !important;
+            fill: none !important;
+        }
+
+        .deliverable-body {
+            max-height: 0 !important;
+            overflow: hidden !important;
+            transition: max-height 0.45s ease !important;
+        }
+
+        .deliverable-body-inner {
+            padding: 0 28px 28px 28px !important;
+        }
+
+        .deliverable-body-inner p {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 15px !important;
+            color: #CCCCCC !important;
+            line-height: 1.7 !important;
+            margin-bottom: 16px !important;
+        }
+
+        .deliverable-body-inner ul {
+            list-style: none !important;
+            margin-bottom: 20px !important;
+        }
+
+        .deliverable-body-inner ul li {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 14px !important;
+            color: #CCCCCC !important;
+            padding: 8px 0 8px 20px !important;
+            position: relative !important;
+            line-height: 1.6 !important;
+        }
+
+        .deliverable-body-inner ul li::before {
+            content: '' !important;
+            position: absolute !important;
+            left: 0 !important;
+            top: 16px !important;
+            width: 6px !important;
+            height: 6px !important;
+            border-radius: 50% !important;
+            background-color: #37CA37 !important;
+        }
+
+        .angle-number {
+            font-family: 'Montserrat', sans-serif !important;
+            font-weight: 700 !important;
+            color: #37CA37 !important;
+            margin-right: 6px !important;
+        }
+
+        .doc-link {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+            padding: 10px 20px !important;
+            background: rgba(55, 202, 55, 0.1) !important;
+            border: 1px solid #37CA37 !important;
+            border-radius: 8px !important;
+            color: #37CA37 !important;
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 13px !important;
+            font-weight: 600 !important;
+            text-decoration: none !important;
+            transition: background 0.3s ease, box-shadow 0.3s ease !important;
+            margin-top: 8px !important;
+        }
+
+        .doc-link:hover {
+            background: rgba(55, 202, 55, 0.2) !important;
+            box-shadow: 0 0 16px rgba(55, 202, 55, 0.15) !important;
+            color: #12E377 !important;
+        }
+
+        .doc-link svg {
+            width: 14px !important;
+            height: 14px !important;
+            stroke: currentColor !important;
+            stroke-width: 2 !important;
+            fill: none !important;
+        }
+
+        /* ===== IFRAME PREVIEW ===== */
+        .iframe-wrapper {
+            position: relative !important;
+            width: 100% !important;
+            border-radius: 12px !important;
+            overflow: hidden !important;
+            border: 1px solid #2a2a2a !important;
+            margin-bottom: 16px !important;
+            background: #0a0a0a !important;
+        }
+
+        .iframe-wrapper iframe {
+            width: 1200px !important;
+            height: 800px !important;
+            border: none !important;
+            transform-origin: top left !important;
+            pointer-events: none !important;
+        }
+
+        .iframe-label {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 11px !important;
+            font-weight: 600 !important;
+            letter-spacing: 2px !important;
+            text-transform: uppercase !important;
+            color: #888888 !important;
+            margin-bottom: 12px !important;
+            display: block !important;
+        }
+
+        /* ===== CASE STUDY ===== */
+        .case-study-section {
+            padding: 80px 0 !important;
+            background-color: #111111 !important;
+        }
+
+        .case-study-card {
+            background: #1B1B1B !important;
+            border: 1px solid #2a2a2a !important;
+            border-radius: 16px !important;
+            padding: 48px !important;
+            max-width: 800px !important;
+            margin: 0 auto !important;
+            display: flex !important;
+            gap: 36px !important;
+            align-items: center !important;
+            transition: border-color 0.3s ease !important;
+        }
+
+        .case-study-card:hover {
+            border-color: #37CA37 !important;
+        }
+
+        .case-study-avatar {
+            width: 100px !important;
+            height: 100px !important;
+            min-width: 100px !important;
+            border-radius: 50% !important;
+            background: linear-gradient(135deg, #37CA37, #1BC405) !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 32px !important;
+            font-weight: 800 !important;
+            color: #FFFFFF !important;
+            box-shadow: 0 0 30px rgba(55, 202, 55, 0.2) !important;
+        }
+
+        .case-study-content h3 {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 22px !important;
+            font-weight: 700 !important;
+            color: #FFFFFF !important;
+            margin-bottom: 12px !important;
+        }
+
+        .case-study-content p {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 15px !important;
+            color: #CCCCCC !important;
+            line-height: 1.7 !important;
+            margin-bottom: 12px !important;
+        }
+
+        .case-study-stats {
+            display: flex !important;
+            gap: 32px !important;
+            margin-top: 16px !important;
+            margin-bottom: 16px !important;
+        }
+
+        .cs-stat {
+            text-align: left !important;
+        }
+
+        .cs-stat-number {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 28px !important;
+            font-weight: 800 !important;
+            color: #37CA37 !important;
+            display: block !important;
+            line-height: 1.2 !important;
+        }
+
+        .cs-stat-label {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            color: #888888 !important;
+            text-transform: uppercase !important;
+            letter-spacing: 1px !important;
+        }
+
+        .case-study-handle {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 14px !important;
+            color: #37CA37 !important;
+            text-decoration: none !important;
+            font-weight: 600 !important;
+            transition: color 0.3s ease !important;
+        }
+
+        .case-study-handle:hover {
+            color: #12E377 !important;
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about-section {
+            padding: 80px 0 !important;
+            background-color: #1B1B1B !important;
+        }
+
+        .about-card {
+            max-width: 700px !important;
+            margin: 0 auto !important;
+            text-align: center !important;
+        }
+
+        .about-card h2 {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 28px !important;
+            font-weight: 700 !important;
+            color: #FFFFFF !important;
+            margin-bottom: 16px !important;
+        }
+
+        .about-card p {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 15px !important;
+            color: #CCCCCC !important;
+            line-height: 1.75 !important;
+            margin-bottom: 12px !important;
+        }
+
+        .about-card .highlight {
+            color: #37CA37 !important;
+            font-weight: 600 !important;
+        }
+
+        /* ===== CTA SECTION ===== */
+        .cta-section {
+            padding: 80px 0 !important;
+            background-color: #111111 !important;
+            text-align: center !important;
+        }
+
+        .cta-section h2 {
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 32px !important;
+            font-weight: 700 !important;
+            color: #FFFFFF !important;
+            margin-bottom: 12px !important;
+        }
+
+        .cta-section p {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 16px !important;
+            color: #888888 !important;
+            margin-bottom: 32px !important;
+        }
+
+        .cta-button {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 10px !important;
+            padding: 16px 40px !important;
+            background: #37CA37 !important;
+            color: #111111 !important;
+            font-family: 'Montserrat', sans-serif !important;
+            font-size: 16px !important;
+            font-weight: 700 !important;
+            border: none !important;
+            border-radius: 10px !important;
+            text-decoration: none !important;
+            cursor: pointer !important;
+            transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease !important;
+            box-shadow: 0 0 20px rgba(55, 202, 55, 0.25) !important;
+        }
+
+        .cta-button:hover {
+            background: #12E377 !important;
+            color: #111111 !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 0 36px rgba(18, 227, 119, 0.35) !important;
+        }
+
+        .cta-button svg {
+            width: 18px !important;
+            height: 18px !important;
+            stroke: #111111 !important;
+            stroke-width: 2.5 !important;
+            fill: none !important;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            padding: 40px 0 !important;
+            text-align: center !important;
+            border-top: 1px solid #2a2a2a !important;
+            background-color: #1B1B1B !important;
+        }
+
+        .footer p {
+            font-family: 'Lato', sans-serif !important;
+            font-size: 13px !important;
+            color: #888888 !important;
+            margin-bottom: 4px !important;
+        }
+
+        .footer a {
+            color: #37CA37 !important;
+            text-decoration: none !important;
+            transition: color 0.3s ease !important;
+        }
+
+        .footer a:hover {
+            color: #12E377 !important;
+        }
+
+        /* ===== DIVIDER ===== */
+        .section-divider {
+            width: 60px !important;
+            height: 3px !important;
+            background: linear-gradient(90deg, #37CA37, #12E377) !important;
+            border-radius: 2px !important;
+            margin: 0 auto 48px auto !important;
+        }
+
+        /* ===== MOBILE RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 0 40px !important;
+            }
+
+            .hero-name {
+                font-size: 48px !important;
+            }
+
+            .hero-subtitle {
+                font-size: 18px !important;
+            }
+
+            .hero-desc {
+                font-size: 15px !important;
+            }
+
+            .stats-grid {
+                gap: 32px !important;
+            }
+
+            .stat-number {
+                font-size: 36px !important;
+            }
+
+            .section-heading {
+                font-size: 26px !important;
+            }
+
+            .deliverable-header {
+                padding: 20px !important;
+            }
+
+            .deliverable-body-inner {
+                padding: 0 20px 20px 20px !important;
+            }
+
+            .case-study-card {
+                flex-direction: column !important;
+                text-align: center !important;
+                padding: 32px 24px !important;
+            }
+
+            .case-study-stats {
+                justify-content: center !important;
+            }
+
+            .cs-stat {
+                text-align: center !important;
+            }
+
+            .cta-section h2 {
+                font-size: 26px !important;
+            }
+
+            .about-card h2 {
+                font-size: 24px !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-name {
+                font-size: 36px !important;
+            }
+
+            .stats-grid {
+                gap: 24px !important;
+            }
+
+            .stat-number {
+                font-size: 30px !important;
+            }
+
+            .stat-label {
+                font-size: 10px !important;
+            }
+
+            .deliverable-title {
+                font-size: 16px !important;
+            }
+
+            .case-study-stats {
+                flex-direction: column !important;
+                gap: 16px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <span>Bradley Copy Ltd</span>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <span class="hero-eyebrow reveal">Built Exclusively For</span>
+            <h1 class="hero-name reveal">Tom Gratwicke</h1>
+            <p class="hero-subtitle reveal">A Complete Webinar Funnel System for ItsTomTrades</p>
+            <p class="hero-desc reveal">I researched your business, your content, your community, and your brand. Then I built a complete webinar funnel package you can look at right now. Everything here is yours.</p>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar reveal">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Campaign Angles</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">Ad Script Concepts</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2">0</span>
+                    <span class="stat-label">Live Pages Built</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1">0</span>
+                    <span class="stat-label">VSL Outline</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DELIVERABLES -->
+    <section class="deliverables-section">
+        <div class="container">
+            <h2 class="section-heading reveal">What I Built For You</h2>
+            <div class="section-divider reveal"></div>
+            <p class="section-subheading reveal">Every piece is based on real research into your market, your audience, and your brand. Click each card to see the details.</p>
+
+            <!-- PHASE: RESEARCH + STRATEGY -->
+            <span class="phase-label reveal">Phase 1: Research + Strategy</span>
+
+            <!-- Research Snapshot -->
+            <div class="deliverable-card reveal">
+                <div class="deliverable-header" onclick="toggleCard(this)">
+                    <div class="deliverable-header-left">
+                        <div class="deliverable-title">Research Snapshot</div>
+                        <div class="deliverable-desc">Deep analysis of ItsTomTrades, your audience, and your conversion opportunities.</div>
+                    </div>
+                    <div class="toggle-icon">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </div>
+                </div>
+                <div class="deliverable-body">
+                    <div class="deliverable-body-inner">
+                        <p>I went through your Trustpilot reviews, your Discord community, your VSL page, your YouTube content, and your social presence. Here are the key findings:</p>
+                        <ul>
+                            <li><strong style="color: #FFFFFF !important;">388 reviews at 4.93/5 on Trustpilot.</strong> Exceptional social proof. But none of these are structured or surfaced on your VSL page in a way that drives conversions.</li>
+                            <li><strong style="color: #FFFFFF !important;">No email capture anywhere in the funnel.</strong> Traffic hits the VSL page and either buys or leaves. No mechanism to capture leads who are interested but not ready.</li>
+                            <li><strong style="color: #FFFFFF !important;">No webinar funnel.</strong> You have the content depth and credibility to run a high-converting webinar. Right now, there is no educational step between your ads and the purchase decision.</li>
+                            <li><strong style="color: #FFFFFF !important;">23,000+ Discord members with no conversion system.</strong> This is a massive warm audience. There is no structured path from community member to paying customer.</li>
+                            <li><strong style="color: #FFFFFF !important;">Testimonials are image-only.</strong> Text-based, searchable, structured testimonials on your sales page would increase trust and SEO visibility.</li>
+                        </ul>
+                        <a href="[RESEARCH_DOC_LINK]" target="_blank" class="doc-link">
+                            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                            View Full Research Document
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Campaign Angles + Ad Concepts -->
+            <div class="deliverable-card reveal">
+                <div class="deliverable-header" onclick="toggleCard(this)">
+                    <div class="deliverable-header-left">
+                        <div class="deliverable-title">Campaign Angles &amp; Ad Concepts</div>
+                        <div class="deliverable-desc">5 campaign angles and 3 ad script concepts built for your market.</div>
+                    </div>
+                    <div class="toggle-icon">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </div>
+                </div>
+                <div class="deliverable-body">
+                    <div class="deliverable-body-inner">
+                        <p>Each angle targets a different segment of your audience and a different emotional trigger. All five are designed to work as ad hooks, email subject lines, and webinar registration headlines.</p>
+                        <ul>
+                            <li><span class="angle-number">01.</span> <strong style="color: #FFFFFF !important;">"One Pair. One Session. One Model."</strong> The Simplicity Mechanism. Positions your system as the antidote to indicator overload. One pair (XAU/USD), one session (New York), one model (CBR). Simple enough to learn in a weekend.</li>
+                            <li><span class="angle-number">02.</span> <strong style="color: #FFFFFF !important;">"80% Win Rate on Gold"</strong> Proof-Led. Leads with verifiable results. The number does the heavy lifting. Backed by your Trustpilot data and student screenshots.</li>
+                            <li><span class="angle-number">03.</span> <strong style="color: #FFFFFF !important;">"Stop Blowing Accounts"</strong> Pain-First. Targets traders who have lost money following complex strategies or so-called gurus. Names the exact frustration they feel on Sunday night before the market opens.</li>
+                            <li><span class="angle-number">04.</span> <strong style="color: #FFFFFF !important;">"Your 9-to-5 Exit Plan"</strong> Aspiration. Speaks to the lifestyle outcome, not the trading mechanics. Funded account + one session per day = freedom from the desk.</li>
+                            <li><span class="angle-number">05.</span> <strong style="color: #FFFFFF !important;">"The Anti-Guru"</strong> Contrarian. Positions you against flashy trading influencers who sell signals and show rented cars. You trade live, show your losses, and teach a repeatable method.</li>
+                        </ul>
+                        <p>The document also includes 3 full ad script concepts across different formats: an idea-led educational ad, a proof-led testimonial ad, and a direct pain-solution ad.</p>
+                        <a href="[COPY_STRATEGY_DOC_LINK]" target="_blank" class="doc-link">
+                            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                            View Copy Strategy Document
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHASE: LIVE PAGES -->
+            <span class="phase-label reveal" style="margin-top: 48px !important;">Phase 2: Live Pages</span>
+
+            <!-- Webinar Registration Page -->
+            <div class="deliverable-card reveal">
+                <div class="deliverable-header" onclick="toggleCard(this)">
+                    <div class="deliverable-header-left">
+                        <div class="deliverable-title">Webinar Registration Page</div>
+                        <div class="deliverable-desc">A fully built registration page in your brand, ready to capture leads.</div>
+                    </div>
+                    <div class="toggle-icon">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </div>
+                </div>
+                <div class="deliverable-body">
+                    <div class="deliverable-body-inner">
+                        <p>This page is built to match your dark mode brand with neon green accents. The headline leads with outcome, the bullet points handle objections, and the form captures name and email. Designed to convert cold traffic from Meta ads.</p>
+                        <span class="iframe-label">Live Preview</span>
+                        <div class="iframe-wrapper" id="reg-iframe-wrapper">
+                            <iframe src="[REGISTRATION_PAGE_URL]" id="reg-iframe" loading="lazy"></iframe>
+                        </div>
+                        <a href="[REGISTRATION_PAGE_URL]" target="_blank" class="doc-link">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            View Live Page
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Confirmation Page -->
+            <div class="deliverable-card reveal">
+                <div class="deliverable-header" onclick="toggleCard(this)">
+                    <div class="deliverable-header-left">
+                        <div class="deliverable-title">Confirmation Page</div>
+                        <div class="deliverable-desc">Post-registration page that builds excitement and reduces no-shows.</div>
+                    </div>
+                    <div class="toggle-icon">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </div>
+                </div>
+                <div class="deliverable-body">
+                    <div class="deliverable-body-inner">
+                        <p>After someone registers, this page confirms their spot, tells them what to expect, and reinforces why they made the right decision. It includes a countdown element, a "what you will learn" summary, and a prompt to join the Discord community while they wait.</p>
+                        <span class="iframe-label">Live Preview</span>
+                        <div class="iframe-wrapper" id="conf-iframe-wrapper">
+                            <iframe src="[CONFIRMATION_PAGE_URL]" id="conf-iframe" loading="lazy"></iframe>
+                        </div>
+                        <a href="[CONFIRMATION_PAGE_URL]" target="_blank" class="doc-link">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            View Live Page
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHASE: VSL -->
+            <span class="phase-label reveal" style="margin-top: 48px !important;">Phase 3: Webinar Script</span>
+
+            <!-- VSL Outline -->
+            <div class="deliverable-card reveal">
+                <div class="deliverable-header" onclick="toggleCard(this)">
+                    <div class="deliverable-header-left">
+                        <div class="deliverable-title">VSL Outline</div>
+                        <div class="deliverable-desc">9-section video sales letter framework built around your CBR Model.</div>
+                    </div>
+                    <div class="toggle-icon">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </div>
+                </div>
+                <div class="deliverable-body">
+                    <div class="deliverable-body-inner">
+                        <p>A complete 9-section VSL outline designed for a webinar-style presentation. Each section is structured to build on the one before it, moving the viewer from curiosity to conviction. Here is the framework:</p>
+                        <ul>
+                            <li><strong style="color: #FFFFFF !important;">Section 1: Hook.</strong> Pattern interrupt that challenges what traders believe about complexity. Opens with a bold claim about one pair, one session, one model.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 2: Problem.</strong> Names the exact pain: blown accounts, indicator overload, fake gurus, the emotional toll of inconsistent trading.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 3: Solution.</strong> Introduces the CBR Model (Consolidation, Breakout, Retest) as the mechanism. Explains why simplicity works when complexity fails.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 4: Credibility.</strong> Your track record, your live trading sessions, your Trustpilot rating, your funded account proof, and the size of your community.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 5: Benefits.</strong> What they get: a repeatable system, one session per day, clarity on entries and exits, a community of 23,000+ traders.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 6: Social Proof.</strong> Structured testimonials from Trustpilot (388 reviews, 4.93/5), student profit screenshots, funded account passes.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 7: The Offer.</strong> Full offer stack including the course, Discord access, live sessions, and bonus materials. Value equation breakdown.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 8: Guarantee.</strong> Risk reversal that addresses the "what if it does not work for me" objection.</li>
+                            <li><strong style="color: #FFFFFF !important;">Section 9: Close.</strong> Direct CTA with urgency. One clear action to take.</li>
+                        </ul>
+                        <p>The full outline with hook copy, talking points, and stage directions is included in the copy strategy document.</p>
+                        <a href="[COPY_STRATEGY_DOC_LINK]" target="_blank" class="doc-link">
+                            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                            View in Copy Strategy Document
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDY -->
+    <section class="case-study-section">
+        <div class="container">
+            <h2 class="section-heading reveal">Client Results</h2>
+            <div class="section-divider reveal"></div>
+            <div class="case-study-card reveal">
+                <div class="case-study-avatar">FR</div>
+                <div class="case-study-content">
+                    <h3>Frank Romano</h3>
+                    <p>We built a webinar funnel for Frank Romano's sales training business. Same process: research, angles, ad scripts, registration page, confirmation page, and a full VSL script.</p>
+                    <div class="case-study-stats">
+                        <div class="cs-stat">
+                            <span class="cs-stat-number">&pound;50K</span>
+                            <span class="cs-stat-label">First Month Revenue</span>
+                        </div>
+                        <div class="cs-stat">
+                            <span class="cs-stat-number">&pound;100K</span>
+                            <span class="cs-stat-label">Scaling Toward</span>
+                        </div>
+                    </div>
+                    <a href="https://instagram.com/frankromano__" target="_blank" class="case-study-handle">@frankromano__</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-card reveal">
+                <h2>About Bradley Copy Ltd</h2>
+                <p>Tom Bradley builds marketing systems for coaching and education businesses. Research, copy, funnels, and ad strategy, all built as one connected system.</p>
+                <p>The pricing model is simple: <span class="highlight">you only pay when you make money.</span> Performance-based. If the funnel does not generate revenue, you do not pay. That is the deal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container reveal">
+            <h2>Want to Talk About Implementing This?</h2>
+            <p>Everything on this page is already built. A quick call to discuss how to put it live.</p>
+            <a href="https://calendar.app.google/bHtRPdE8fkkvgxcD8" target="_blank" class="cta-button">
+                Book a 15-Minute Call
+                <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p><a href="https://calendar.app.google/bHtRPdE8fkkvgxcD8" target="_blank">Bradley Copy Ltd</a> &copy; 2026</p>
+            <p>Built with research, strategy, and code.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ===== SCROLL REVEAL (IntersectionObserver) =====
+        document.addEventListener('DOMContentLoaded', function() {
+            var revealElements = document.querySelectorAll('.reveal');
+            var observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15,
+                rootMargin: '0px 0px -40px 0px'
+            });
+
+            revealElements.forEach(function(el) {
+                observer.observe(el);
+            });
+
+            // ===== COUNT-UP ANIMATION =====
+            var statsSection = document.querySelector('.stats-bar');
+            var statsAnimated = false;
+
+            var statsObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting && !statsAnimated) {
+                        statsAnimated = true;
+                        var statNumbers = document.querySelectorAll('.stat-number[data-target]');
+                        statNumbers.forEach(function(el) {
+                            var target = parseInt(el.getAttribute('data-target'));
+                            var duration = 1600;
+                            var startTime = null;
+
+                            function animate(currentTime) {
+                                if (!startTime) startTime = currentTime;
+                                var progress = Math.min((currentTime - startTime) / duration, 1);
+                                var eased = 1 - Math.pow(1 - progress, 3);
+                                el.textContent = Math.floor(eased * target);
+                                if (progress < 1) {
+                                    requestAnimationFrame(animate);
+                                } else {
+                                    el.textContent = target;
+                                }
+                            }
+
+                            requestAnimationFrame(animate);
+                        });
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            statsObserver.observe(statsSection);
+
+            // ===== IFRAME SCALING =====
+            function scaleIframes() {
+                var wrappers = document.querySelectorAll('.iframe-wrapper');
+                wrappers.forEach(function(wrapper) {
+                    var iframe = wrapper.querySelector('iframe');
+                    if (iframe) {
+                        var containerWidth = wrapper.offsetWidth;
+                        var scale = containerWidth / 1200;
+                        iframe.style.transform = 'scale(' + scale + ')';
+                        wrapper.style.height = (800 * scale) + 'px';
+                    }
+                });
+            }
+
+            scaleIframes();
+            window.addEventListener('resize', scaleIframes);
+        });
+
+        // ===== ACCORDION TOGGLE =====
+        function toggleCard(header) {
+            var card = header.parentElement;
+            var body = card.querySelector('.deliverable-body');
+            var icon = header.querySelector('.toggle-icon');
+            var isOpen = icon.classList.contains('open');
+
+            // Close all other cards
+            var allCards = document.querySelectorAll('.deliverable-card');
+            allCards.forEach(function(otherCard) {
+                if (otherCard !== card) {
+                    var otherBody = otherCard.querySelector('.deliverable-body');
+                    var otherIcon = otherCard.querySelector('.toggle-icon');
+                    if (otherIcon && otherIcon.classList.contains('open')) {
+                        otherIcon.classList.remove('open');
+                        otherBody.style.maxHeight = '0px';
+                    }
+                }
+            });
+
+            // Toggle current card
+            if (isOpen) {
+                icon.classList.remove('open');
+                body.style.maxHeight = '0px';
+            } else {
+                icon.classList.add('open');
+                body.style.maxHeight = body.scrollHeight + 'px';
+            }
+        }
+    </script>
+</body>
+</html>
